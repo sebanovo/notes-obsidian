@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b84feb18909d68e8",
+        "id": "f048197996026072",
         "type": "tabs",
         "children": [
           {
-            "id": "2a6a9fec6f34054c",
+            "id": "5d0de41db1d513fa",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IHC/Apuntes.md",
+                "file": "SW1  2-2026/apuntes/10. Estimaciones Parte 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Apuntes"
-            }
-          },
-          {
-            "id": "7650641858b3921f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "IHC/Guion Venta Presupuesto Estudiantil.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Guion Venta Presupuesto Estudiantil"
+              "title": "10. Estimaciones Parte 2"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -201,20 +186,28 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7650641858b3921f",
+  "active": "5d0de41db1d513fa",
   "lastOpenFiles": [
+    "SW1  2-2026/apuntes/9. Estimaciones Parte 1.md",
+    "SW1  2-2026/apuntes/10. Estimaciones Parte 2.md",
+    "SW1  2-2026/apuntes/8. Gestión de proyecto de software.md",
+    "SW1  2-2026/apuntes/11. Gestión de Riesgo.md",
+    "SW1  2-2026/tareas/Tareas-#1 y #2.md",
+    "SW1  2-2026/tareas/Tareas-#3.md",
+    "SW1  2-2026/tareas/Tareas-#4 y #5.md",
+    "SW1  2-2026/2do Examen/2do Examen (Diagramador UML parte 2) SB.md",
+    "SW1  2-2026/2do Examen/2do Examen (Diagramador UML parte 2) SA.md",
+    "SW1  2-2026/1er Examen/Apuntes Doc Primer Pacial + 20pts.md",
+    "SW1  2-2026/1er Examen/1er Examen IA.md",
+    "SW1  2-2026/1er Examen/1er Examen (Diagramador UML) SA.md",
+    "SW1  2-2026/1er Examen/1er Examen (Diagramador UML) SB.md",
+    "SW1  2-2026/apuntes/7. Factores de Calidad.md",
+    "SW1  2-2026/apuntes/7. Factores de Calidad.md - Acceso directo.lnk",
+    "IHC/Guion Venta Presupuesto Estudiantil.md",
     "IHC/Posibles Preguntas de codigo.md",
     "Sin título.canvas",
     "IHC/Apuntes.md",
-    "IHC/Guion Venta Presupuesto Estudiantil.md",
-    "SW1  2-2026/apuntes/7. Factores de Calidad.md",
-    "SW1  2-2026/tareas/Tareas-#4 y #5.md",
-    "SW1  2-2026/apuntes/11. Gestión de Riesgo.md",
-    "SW1  2-2026/apuntes/10. Estimaciones Parte 2.md",
     "SW1  2-2026/Tareas Asignadas.md",
-    "SW1  2-2026/apuntes/9. Estimaciones Parte 1.md",
-    "SW1  2-2026/apuntes/8. Gestión de proyecto de software.md",
-    "SW1  2-2026/tareas/Tareas-#1 y #2.md",
     "SW1  2-2026/apuntes/1. Métricas del Software.md",
     "SW1  2-2026/apuntes/2. Preguntas Analisís.md",
     "SW1  2-2026/apuntes/4. Marco de trabajo genérico del software (MTGPS) Parte I.md",
@@ -227,12 +220,6 @@
     "SI2 1-2026/Presentación Proyecto.md",
     "SI2 1-2026/Sprint Especial.md",
     "SI2 1-2026/Sistema de Finanzas.md",
-    "SI2 1-2026/Perfil Del Proyecto.md",
-    "SI2 1-2026/Examen I,II Auxilio Mecánico.md",
-    "SI2 1-2026/Apuntes 9 Softwares.md",
-    "SI2 1-2026/7 Funcionalidades para todos los proyectos.md",
-    "SW1  2-2026/2do Examen/2do Examen (Diagramador UML parte 2) SB.md",
-    "SW1  2-2026/2do Examen/2do Examen (Diagramador UML parte 2) SA.md",
     "SIG/PROYECTO FINAL",
     "SIG/EXAMENES",
     "Anexos/Pasted image 20261027174012.png",
@@ -248,7 +235,6 @@
     "SW1  2-2026/tareas",
     "IHC/research",
     "IHC/persona",
-    "IHC/flujo/flujo.html",
     "Sin título 1.canvas"
   ]
 }
