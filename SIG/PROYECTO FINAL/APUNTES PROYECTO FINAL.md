@@ -113,4 +113,58 @@ Al finalizar el semestre se debe presentar:
 
 * **Conformación de Grupos:** Grupos de hasta **5 integrantes** (los grupos con 3 personas deben incorporar 1 o 2 miembros adicionales).
 * **Fecha de Entrega Final:** Semana de exámenes finales (aproximadamente entre fines de noviembre y principios de diciembre).
-* **Proyección Institucional:** Los mejores proyectos coordinarán con Decanato para presentar la herramienta a las autoridades universitarias (Vicerrectorado/DETIC) y publicarla oficialmente en el portal web institucional con el reconocimiento de autoría correspondiente a los estudiantes.
+*  **Proyección Institucional:** Los mejores proyectos coordinarán con Decanato para presentar la herramienta a las autoridades universitarias (Vicerrectorado/DETIC) y publicarla oficialmente en el portal web institucional con el reconocimiento de autoría correspondiente a los estudiantes.
+
+
+
+---
+  
+Apuntes Proyecto
+
+- Base de TIC
+    
+- Todo debe de estar en WGS84
+    
+- Datos vectoriales: puntos, líneas y poligonos
+    
+- Opcional soporte para no videntes
+    
+- Canchas y caminos también deberían de ser polígonos
+    
+- Calcular superficie si se tiene que calcular
+    
+
+# Consultas
+
+## consultas alfanuméricas
+
+- Sencillas no vale tanto
+
+## consultas espaciales
+
+- donde están las carreras de la facultad de computación
+- kioskos internos
+- etc...consultas más que todos espaciales (vale mucho)
+
+> Con leyendas y tablas de infraestructura de la base de datos
+
+# Stack Tecnológico
+
+- Aplicación WEB
+- Hacer un solo proyecto grupal
+
+Plano digital universitario
+
+# Fecha de entrega
+
+- 1 mes y una semana
+    
+- Ultima semana de la fecha de los exámenes finales
+    
+- Mapa de todo (Módulos y campus)
+    
+
+Grupo 18  
+7.FEDERACION UNIVERSITARIA DE PROFESORES Y ASOCIACIONES DE DOCENTES FACULTATIVOS
+
+7. FEDERACION UNIVERSITARIA DE PROFESORES y las asociaciones donde están ubicadas
